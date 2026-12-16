@@ -187,7 +187,7 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
     print("लिहिलं:", OUT, round(os.path.getsize(OUT) / 1024), "KB")
-    hist = build_payload(big, universe, now, HDAYS, ("h", "l", "c", "v"), False)
+    hist = build_payload(big, universe, now, HDAYS, ("o", "h", "l", "c", "v"), False)
     with open(OUT_H, "w", encoding="utf-8") as f:
         json.dump(hist, f, separators=(",", ":"), ensure_ascii=False)
     print("लिहिलं:", OUT_H, round(os.path.getsize(OUT_H) / 1024), "KB")
